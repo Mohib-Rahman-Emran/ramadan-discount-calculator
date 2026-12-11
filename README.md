@@ -1,14 +1,21 @@
-# Ramadan Discount Calculator
+# MRE Calculator — Ramadan Student Fee Discount Calculator
 
-A simple command-line Python calculator that computes a student's discounted monthly fee in Afghanis (Afg) based on their financial situation during Ramadan.
+A web and command-line Python calculator built by **Mohib Rahman Emran (MRE)** that computes a student's discounted monthly tuition in Afghanis (Afg) based on their financial situation during Ramadan.
+
+## Live Web App
+Test the calculator directly in your browser (no installation required):
+**[Open MRE Calculator](https://streamlit.app)**
 
 ## How It Works
-1. Prompts for the student's original monthly fee in `Afg`.
-2. Prompts for the Ramadan discount percentage (`%`).
-3. Calculates and displays the final payable fee using `(1 - discount / 100) * original_fee`.
+1. Enter the student's original monthly fee in `Afg`.
+2. Select or enter the Ramadan discount percentage (`%`).
+3. Automatically calculates the final payable fee and total savings using `(1 - discount / 100) * original_fee`.
 
-## Example Output
-```text
-How much is the student's monthly fee (Afg): 1000
-How much Ramadan discount is given (%): 50
-The original fee is 1000.0 Afg, and a 50.0% discount is given to the student. Therefore, they have to pay only 500.0 Afg.
+## Project Files
+* `app.py` — Interactive Streamlit web application
+* `ramadan_discount.py` — Command-line Python script for terminal or IDLE
+* `requirements.txt` — Dependencies for cloud deployment
+
+## Run Locally (Command Line)
+```bash
+python ramadan_discount.py
